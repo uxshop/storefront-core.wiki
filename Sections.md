@@ -78,7 +78,7 @@ Lista dos componentes de configuração dos blocos da seção, os blocks podem t
      "name": "Banner item",
      "settings": [
        {
-         "type": "image-picker",
+         "type": "image_picker",
          "group": "Conteúdo",
          "id": "src",
          "label": "Banner",
@@ -113,7 +113,7 @@ Lista dos componentes de configuração dos blocos da seção, os blocks podem t
 
 ```javascript
 {
-    type: 'color-picker',
+    type: 'color_picker',
     id: 'myId',
     label: 'My label',
     info: 'My info',
@@ -129,7 +129,7 @@ Lista dos componentes de configuração dos blocos da seção, os blocks podem t
 
 ```javascript
 {
-    type: 'date-picker',
+    type: 'date_picker',
     id: 'myId',
     label: 'My label',
     info: 'My info',
@@ -145,7 +145,7 @@ Lista dos componentes de configuração dos blocos da seção, os blocks podem t
 
 ```javascript
 {
-    type: 'font-picker',
+    type: 'font_picker',
     id: 'myId',
     label: 'My label',
     info: 'My label',
@@ -189,7 +189,7 @@ Lista dos componentes de configuração dos blocos da seção, os blocks podem t
 
 ```javascript
 {
-    type: 'image-picker',
+    type: 'image_picker',
     id: 'myId',
     label: 'My label',
     info: 'My info',
